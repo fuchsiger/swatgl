@@ -28,6 +28,6 @@ In case you find bugs & errors, have feedback or face any kind of application is
 ## Download
 
 https://gitlab.com/lshm1/swat-g 
-<br/> Use the latest version and navigate to src/gl_routine to find the executable of the current release.
+<br/> Use the release or main branch and navigate to /bin to find the executable of the current release.
 <br/>
 An example SWAT-GL model can be downloaded from [Zenodo](https://zenodo.org/records/10962425)
