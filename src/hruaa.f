@@ -267,7 +267,10 @@
         pdvas(78) = hruaao(71,j)
 !!      phos due to crack flow (tvap)
         pdvas(79) = hruaao(72,j)
-
+        pdvas(80) = hruaao(73,j) !! Timo Glacier Melt
+        pdvas(81) = hruaao(74,j) !! Timo Glacier Accumulation
+        pdvas(82) = hruaao(75,j) !! Timo Glacier Sublimation
+        pdvas(83) = hru_glww2(j)/1000 !! Timo Glacier WE in m
 
         if (ipdvas(1) > 0) then
           do ii = 1, itots
@@ -282,7 +285,7 @@
         endif
 
           if (iscen == 1 .and. isproj == 0) then
-          write (28,1000) cropname, j, subnum(j), hruno(j), sb,         
+          write (28,1000) cropname, j, subnum(j), hruno(j), sb,         !! ACtual Writing Loop
      &        nmgt(j), years, hru_km(j), (pdvs(ii), ii = 1, itots)
           else if (isproj == 1) then
           write (21,1000) cropname, j, subnum(j), hruno(j),             
@@ -308,8 +311,8 @@
 
       return
 
-1000  format (a4,i5,1x,a5,a4,i5,1x,i4,1x,f4.1,e10.5,66f10.3,1x,
-     *e10.5,1x,e10.5,8e10.3,3f10.3)
+1000  format (a4,i5,1x,a5,a4,i5,1x,i4,1x,f4.1,e10.5,66f10.3,1x,     ! SWAT-GL Timo modified
+     *e10.5,1x,e10.5,8e10.3,7f10.3)
 2000  format (a4,i5,1x,a5,a4,i5,1x,i4,1x,f4.1,e10.5,66f10.3,1x,
      *e10.5,1x,e10.5,5e10.3,6f10.3,1x,i4)
 1001  format (a4,i7,1x,a5,a4,i5,1x,i4,1x,f4.1,e10.5,66f10.3,1x,

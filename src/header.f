@@ -90,7 +90,7 @@
      &         "LATNO3kg/h","GWNO3kg/ha","CHOLAmic/L","CBODU mg/L",     
 !    &        " DOXQ mg/L","   QTILEmm"," TNO3kg/ha"," TVAPkg/ha"/)
      &         " DOXQ mg/L"," TNO3kg/ha","   QTILEmm"," TVAPkg/ha",
-     &         "    SnoCov","  GLMELTmm","   GLACCmm"/)  
+     &         "  GLMELTmm","   GLACCmm"/)  
       
 !!    numbers printed to VB interface subbasin output file 
       icolb = (/35,45,55,65,75,85,95,105,115,125,135,145,               

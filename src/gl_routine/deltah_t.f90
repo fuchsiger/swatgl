@@ -31,7 +31,7 @@
                 if (gla_sub2(j)>20) then
                     ! Large Valley Glacier >20 km²
                     dh(ii) = (e_norm(ii) - 0.02)**6 + 0.12 *(e_norm(ii)-0.02)                    
-                elseif (gla_sub2(j)>5 .AND. gla_sub2(j)<=20)then
+                elseif (gla_sub2(j)>5 .AND. gla_sub2(j)<=20)then 
                     ! Medium Valley Glacier 5-20 km²
                     dh(ii) = (e_norm(ii) - 0.05)**4 + 0.19 *(e_norm(ii)-0.05) + 0.01
                 else

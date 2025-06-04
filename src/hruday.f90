@@ -546,7 +546,7 @@
       return
 
 1000  format (a4,i5,1x,a5,a4,i5,1x,i4,1x,i4,e10.5,66f10.3,1x,e10.5,1x,e10.5,8e10.3,3f10.3,1x,i4)
-1001  format (a4,i5,1x,a5,a4,i5,1x,i4,1x,i4,e10.5,66f10.3,1x,e10.5,1x,e10.5,8e10.3,3f10.3,5f10.3)
+1001  format (a4,i5,1x,a5,a4,i5,1x,i4,1x,i4,e10.5,66f10.3,1x,e10.5,1x,e10.5,8e10.3,3f10.3,5f10.3)  ! ACtual Format SWAT-GL
 9000  format(i4,i4,i2,i8,21(f16.3))
 9001  format(i4,i4,i8,48(f16.3))
       end

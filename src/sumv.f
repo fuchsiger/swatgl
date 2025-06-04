@@ -522,6 +522,11 @@
         hrumono(70,j) = hrumono(70,j) + gw_qdeep(j)
         hrumono(71,j) = hrumono(71,j) + latq(j) - lpndloss - lwetloss
         hrumono(72,j) = hrumono(72,j) + vap_tile
+        !! Timo SWAT-GL Glacier Var Aggregation             
+        hrumono(73,j) = hrumono(73,j) + glmlt               !! Timo Glacier Melt
+        hrumono(74,j) = hrumono(74,j) + glacc               !! Timo Glacier Accumulation
+        hrumono(75,j) = hrumono(75,j) + glsublim            !! Timo Glacier Sublimation
+        hrumono(76,j) = hru_glww2(j)/1000   !! Timo Glacier WE in m
 
         wtrmon(1,j) = wtrmon(1,j) + pndev / cnv
         wtrmon(2,j) = wtrmon(2,j) + pndsep / cnv

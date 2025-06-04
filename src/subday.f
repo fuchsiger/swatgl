@@ -94,9 +94,9 @@
       pdvab(23) = sub_tileq(sb)      !! tile flow  jane f.
       pdvab(22) = sub_tileno3(sb)    !! tileno3
       pdvab(24) = sub_vaptile(sb)    !! phos due to crack flow
-      pdvab(25) = sub_snocov(sb) !! Timo Snow Cover
-      pdvab(26) = sub_glmlt(sb)!! Timo Glacier Melt
-      pdvab(27) = sub_glacc(sb)!! Timo Glacier Accumulation
+  !    pdvab(25) = sub_snocov(sb) !! Timo Snow Cover
+      pdvab(25) = sub_glmlt(sb)!! Timo Glacier Melt
+      pdvab(26) = sub_glacc(sb)!! Timo Glacier Accumulation
       !test2=sub_snocov(sb)
       !test=sub_glmlt(sb)
       !test2=sub_glmlt2(sb)
@@ -137,7 +137,7 @@
 !1000 format ('BIGSUB',i4,1x,i8,1x,i4,e10.5,18f10.3)
 !1000 format ('BIGSUB',i4,1x,i8,1x,i4,e10.5,21f10.3)
  1000 format ('BIGSUB',i4,1x,i8,1x,i4,e10.5,18e10.3,1x,e10.5,5e10.3,   !! Subbasin File 
-     &  3f10.2) 
+     &                                               2f10.2) 
  1001 format('BIGSUB22',i4,1x,i8,1x,i2,1x,i2,1x,i4,1x,e10.5,18e10.3,1x, 
      &  e10.5,5e10.3,1x,i3,1x,e10.5)
       end 

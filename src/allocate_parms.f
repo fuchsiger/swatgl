@@ -57,7 +57,7 @@
       mvaro = 33
       mhruo = 83 !! Timo modified (HRU Column Numbers)
       mrcho = 62
-      msubo = 27 !! Timo modified (Subbasin Column Numbers)
+      msubo = 26 !! Timo modified (Subbasin Column Numbers)
       mstdo = 113
       motot = 600             !! (50 years limit)
       
@@ -1463,9 +1463,9 @@
       allocate (hrupsty(mpst,4,mhru))
       allocate (icols(mhruo))
       allocate (ipdvas(mhruo))
-      allocate (hrumono(74,mhru))
-      allocate (hruyro(74,mhru))
-      allocate (hruaao(74,mhru))
+      allocate (hrumono(76,mhru))
+      allocate (hruyro(76,mhru))
+      allocate (hruaao(76,mhru))
       allocate (wtrmon(40,mhru))
       allocate (wtryr(40,mhru))
       allocate (wtraa(40,mhru))

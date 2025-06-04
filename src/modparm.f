@@ -744,7 +744,7 @@
       character(len=16), dimension (:), allocatable :: snam
       character(len=17), dimension (300) :: pname
 !!    adding qtile to output.hru write 3/2/2010 gsm  increased heds(70) to heds(71)
-      character(len=13) :: heds(83),hedb(27),hedr(46),hedrsv(41)
+      character(len=13) :: heds(83),hedb(26),hedr(46),hedrsv(41)
       character(len=13) :: hedwtr(40),hedgl(7)
       character(len=4) :: title(60), cpnm(5000)
       character(len=17), dimension(50) :: fname

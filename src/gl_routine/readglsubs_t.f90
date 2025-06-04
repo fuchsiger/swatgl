@@ -12,7 +12,9 @@
            gla_fr_basin,gla_fr_sub2,hru_glww_gltot,hru_glww_basin, sub_km,gla_fr_sub3, es_gl_elev, &
            hru_gl_elev,fractest,fractest2,es_gl_ra,hru_es_id,numes, escheck,hru_glww2,es_glmlt,sub_glmlt2, &
            hru_glww_sub,hru_fr_es,vol_gl1,vol_gl2, iyr,es_gl_mn_elev,es_gl_mx_elev,hedgl,dh,e_norm, &
-           glmtmp,glmfmx,glmfmn,f_frze,f_accu,es_gl_m,es_gl_m2,esdist,es_gl_a2_scale,es_gl_m2_init,es_gl_a2_init
+           glmtmp,glmfmx,glmfmn,f_frze,f_accu,es_gl_m,es_gl_m2,esdist,es_gl_a2_scale,es_gl_m2_init,es_gl_a2_init, &
+           gl_anmb2, gl_anmb, gl_anmb3
+
        !implicit none
        integer::j,k
        integer:: IU, ierr, cnt, cnt2, I, xy, count
@@ -55,6 +57,9 @@
        glmfmn=0
        f_frze=0
        f_accu=0
+       gl_anmb2 = 0.
+       gl_anmb3 = 0.
+       gl_anmb = 0.
        !real:: eb_bounds
        !eb_bound =[2300,2700,3100,3650,max([subs(:).ElevMax])]
     
@@ -187,10 +192,12 @@
        es_gl_wm=0.
        es_gl_m=0.
        es_gl_elev=0.
-       do i=1,cnt
+       do i=1,cnt ! Subbasin Loop
             !if (i==2) esdist=(subs_es_bound(i)-subs_es_bound(i-1))/2
             if (i>1 .AND. esdist==0) then
-                if (subs_es_bound(i-1)>0) esdist=(subs_es_bound(i)-subs_es_bound(i-1))/2
+                if (subs_es_bound(i-1)>0 .AND. subs_es_bound(i)>0) then
+                    esdist=(subs_es_bound(i)-subs_es_bound(i-1))/2
+                end if 
             end if
             if (subs_es_gl_a(i)>0) then
                 ! vol1=vol1+subs_es_gl_a(i)*subs_es_gl_m(i)

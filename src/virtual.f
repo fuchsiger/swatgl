@@ -282,10 +282,10 @@
           gl_anmb2 = 0
           gl_anmb3 = 0
           !cnt=0
-        elseif (j==1 .and. curyr==1 .and. iida==1) then
-          gl_anmb = 0
-          gl_anmb2 = 0
-          gl_anmb3 = 0
+        !elseif (j==1 .and. curyr==1 .and. iida==1) then
+        !  gl_anmb = 0
+        !  gl_anmb2 = 0
+        !  gl_anmb3 = 0
           !gl_anmb(sb) = 0
           !gl_anmb2(sb) = 0
           !gl_anmb3(j) = 0
@@ -722,7 +722,9 @@
          submono(18,sb) = submono(18,sb) + sub_tileq(sb)    !! jane f. 
          submono(19,sb) = submono(19,sb) + sub_tileno3(sb)
          submono(20,sb) = submono(20,sb) + sub_vaptile(sb)  !! jane f.
-
+   !      submono(21,sb) = submono(21,sb) + sub_snocov(sb) !! Timo SWAT-GL
+         submono(21,sb) = submono(21,sb) + sub_glmlt(sb)! !! Timo SWAT-GL
+         submono(22,sb) = submono(22,sb) + sub_glacc(sb)! !! Timo SWAT-GL
           if (iprint == 1) call subday
         end if
       endif

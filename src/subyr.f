@@ -85,7 +85,9 @@
         pdvab(23) = subyro(18,sb)    !!qtile jane f.
         pdvab(22) = subyro(19,sb)    !!tile_no3
         pdvab(24) = subyro(20,sb)    !!phos due to crack flow jane f.
-
+   !     pdvab(25) = subyro(21,sb)    !!Timo SWAT-GL
+        pdvab(25) = subyro(21,sb)    !!Timo SWAT-GL
+        pdvab(26) = subyro(22,sb)    !!Timo SWAT-GL
         if (ipdvab(1) > 0) then
           do ii = 1, itotb
             pdvb(ii) = pdvab(ipdvab(ii))
@@ -100,5 +102,6 @@
 
       return
 !1000 format ('BIGSUB',i4,1x,i8,1x,i4,e10.5,21f10.3)
- 1000 format ('BIGSUB',i4,1x,i8,1x,i4,e10.5,18f10.3,1x,e10.5,5e10.3)
+ 1000 format ('BIGSUB',i4,1x,i8,1x,i4,e10.5,18f10.3,1x,e10.5,5e10.3,
+     &                                                   2f10.3)
       end 
