@@ -326,16 +326,10 @@
         
        !! TIMO Glacier Annual Mass Balance
         !gl_anmb(sb) = sub_glacc(sb) - sub_glmlt(sb)
-        gl_anmb(sb) = gl_anmb(sb) - (glacc + glmlt + glsublim) 
-     &                * hru_fr(j) * hru_km(j)*1000 ! Sub Method 1 
+        gl_anmb(sb) = gl_anmb(sb) + (glacc - glmlt - glsublim) 
+     &                * hru_gla_scale(j)*1000 ! Sub Method 1 (With scaled HRU glacier areas)
         gl_anmb2(sb) = gl_anmb2(sb) + ((glacc - glmlt - glsublim) 
      &                * hru_fr(j) * sub_km(sb)*1000) ! Sub Method 2 Mass Balance in m³ (1000 is conversion factor) (OLD APPROACH)!
-      !   gl_anmb2(sb) = gl_anmb2(sb) + ((glacc - glmlt - glsublim) 
-      !&                * hru_fr(j) * gla_sub2(sb)*1000) ! Sub Method 2 Mass Balance in m³ (1000 is conversion factor)
-        !gl_anmb2(sb) = gl_anmb2(sb) + glmlt - glacc ! Sub Method 2
-        gl_anmb3(sb) = gl_anmb3(sb) + ((glacc - glmlt - glsublim) 
-     &                * sub_km(sb)*1000)
-       ! gl_anmb3(j) = gl_anmb3(j) + glmlt ! HRU 
 
       
       !! Call delta-h subroutine at the end of each Glaciological Year

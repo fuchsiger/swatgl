@@ -271,15 +271,21 @@
           
                 !! Seibert Accumulation
                 elseif (iiacc==1) then
-                ! f_accu based on simple constant transformation value (between 0.001 and 0.003 which corresponds to 0.1% - 0.3%)
-                  if (f_accu(j)>0.005) f_accu(j)=0.005
+                ! f_accu based on simple constant transformation value (between 0.001 and 0.003 which corresponds to 0.1% - 0.3%,cap is deactivated for users)
+                  !if (f_accu(j)>0.01) f_accu(j)=0.01
                   glacc_eb = snoeb(ib,j) * f_accu(j) !! Timo Glacier Accumulation of HRU
 
                 !! Luo Accumulation
                 elseif (iiacc==0) then
+                !! Approach mostly for summer accumulation type glaciers
                 !! f_accu = 0.003 [0.001 and 0.003]          
                 if (snoeb(ib,j)>0) then
-                    b = f_accu(j) * (1 + Sin((iida - 81)/58.09))
+                    !! Check for NS or SH
+                    if (sub_lat(hru_sub(ihru)) < 0) then
+                      b = f_accu(j) * (1 + Sin((iida - 263.5)/58.09))
+                    else
+                      b = f_accu(j) * (1 + Sin((iida - 81)/58.09))                        
+                    end if
                     glacc_eb = snoeb(ib,j) * b !! Timo Glacier Accumulation of HRU
                 endif
                 glacc_eb = glacc_eb * gl_sc(j) !! Analogously to glmlt -> adapt to snow covered area

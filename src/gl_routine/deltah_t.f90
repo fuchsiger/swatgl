@@ -3,7 +3,7 @@
     
     use parm
     
-    real::vv,sum_v,v_control,v_control2,v_control3, esmn,xx
+    real::vv,vv2,sum_v,v_control,v_control2,v_control3, esmn,xx
     integer::j,ii
     vv = 0.
     xx = 0.
@@ -16,7 +16,8 @@
         sum_v=0
         dh=0.
         e_norm=0.
-        vv=gl_anmb2(j) ! Glacier Mass Balance Change as Volume (dM in [m³])
+        vv2=gl_anmb2(j) ! Glacier Mass Balance Change as Volume (dM in [m³]) based on fixed HRU area
+        vv=gl_anmb(j) ! Glacier Mass Balance Change as Volume (dM in [m³]) based on glacier area scaling 
         ! Check if Glacier Subbasin
         !if (gla_sub2(j)>0) then 
         if (subs_gl(j)==1) then

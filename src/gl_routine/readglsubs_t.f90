@@ -13,7 +13,7 @@
            hru_gl_elev,fractest,fractest2,es_gl_ra,hru_es_id,numes, escheck,hru_glww2,es_glmlt,sub_glmlt2, &
            hru_glww_sub,hru_fr_es,vol_gl1,vol_gl2, iyr,es_gl_mn_elev,es_gl_mx_elev,hedgl,dh,e_norm, &
            glmtmp,glmfmx,glmfmn,f_frze,f_accu,es_gl_m,es_gl_m2,esdist,es_gl_a2_scale,es_gl_m2_init,es_gl_a2_init, &
-           gl_anmb2, gl_anmb, gl_anmb3
+           gl_anmb2, gl_anmb, gl_anmb3, hru_gla_scale
 
        !implicit none
        integer::j,k
@@ -218,6 +218,7 @@
        !! d) Create Glacier HRUs
        !! Assign subbasin values to HRUs where needed
        hru_gla=0.
+       hru_gla_scale=0.
        hru_glww=0.
        hru_glww_gltot=0.
        hru_glww_basin=0.
@@ -332,6 +333,7 @@
                         
                         ! HRU GWE on ES Scale
                         hru_gla(cnt)=es_gl_a2(count,i)*test2 !! Timo Glacier Area of GHRU based on HRU Fraction of ES
+                        hru_gla_scale(cnt)=es_gl_a2(count,i)*test2 !! Timo Glacier Area of GHRU based on HRU Fraction of ES
                         
                         ! Option 1 (weighted ES for glacier)
                         !hru_glww(cnt)=es_gl_wm2(count,i)*test2 !! Timo Weighted GWE of GHRU based on HRU Fraction of ES
@@ -365,7 +367,8 @@
                         vol3=vol3+(hru_glww2(cnt)*es_gl_a2(count,i)*test2)
                         
                     else
-                       hru_gla(cnt)=0   
+                       hru_gla(cnt)=0
+                       hru_gla_scale(cnt)=0
                        hru_glww(cnt)=0
                        hru_glww_basin(cnt)=0
                        hru_glww_gltot(cnt)=0
@@ -376,6 +379,7 @@
                !! If LULC no glacier
                else
                    hru_gla(cnt)=0
+                   hru_gla_scale(cnt)=0
                    hru_glww(cnt)=0
                    hru_glww_basin(cnt)=0
                    hru_glww_gltot(cnt)=0

@@ -337,6 +337,7 @@
       integer, dimension (:), allocatable :: glsec_num ! Number of Elevation Sections per Subbasin / Glacier
       real, dimension (:), allocatable :: glw_sub, hru_glw ! Total GWE / Glacier Mass per Subbasin & HRU
       real, dimension (:), allocatable :: gla_sub,gla_sub2, hru_gla ! Total Glacier Area per Subbasin & HRU
+      real, dimension (:), allocatable :: hru_gla_scale ! Total Glacier Area per Subbasin & HRU
       real, dimension (:), allocatable :: glar_sub,glar_sub2 ! Relative Glacier Area per Subbasin & HRU
       real, dimension (:), allocatable :: glww_sub,glww_sub2 ! Total Weighted GWE / Glacier Mass per Subbasin 
       real, dimension (:), allocatable :: hru_glww,hru_glww_gltot  ! Total Weighted GWE / Glacier Mass per ES and Total Glacier Area Scale

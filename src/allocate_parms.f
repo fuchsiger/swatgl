@@ -481,6 +481,7 @@
       allocate (hru_gl_elev(mhru),hru_glww2(mhru)) !! Timo Glacier Elevation Boundary of HRU      
       allocate(hru_gl(mhru),hru_es_id(mhru))   !! Timo Glacierized yes or no (1 = yes)
       allocate(hru_gla(mhru),hru_glww(mhru)) !! Timo Glacier Area of HRU
+      allocate(hru_gla_scale(mhru))!! Timo Glacier Area of HRU Scaled
       allocate(hru_glww_basin(mhru),hru_glww_gltot(mhru)) !! Timo Glacier Area of HRU
       allocate(gla_sub(msub),gla_sub2(msub)) !! Timo Glacier Subbasin Glacier Area
       allocate(glar_sub(msub),glar_sub2(msub)) !! Timo Glacier Subbasin Glacier Area
