@@ -1,4 +1,4 @@
-# SWAT-GL Rev664 <img title="" src="file:///images/sgl_logo.png" alt="loading-ag-129" width="80">
+# SWAT-GL Rev664<img src="file:///E:/02_Models/06_GlacierModule/06_SWAT-GL_Release/250401/images/sgl_logo.png" title="" alt="" width="81">
 
 This repository contains SWAT-GL, a modified version of the hydrological model [SWAT](https://swat.tamu.edu/) (Soil Water Assessment Tool). SWAT-GL extends the traditional SWAT by explicitly considering glacier dynamics. The version for SWAT+, called SWAT+GL, can be accessed [here](https://gitlab.com/lshm1/swatpgl).
 
@@ -20,8 +20,6 @@ Further insights about the implemention in SWAT can be received from our recentl
 In case you will use SWAT-GL, please cite as follows:<br/> 
 
 Schaffhauser, Timo, Ye Tuo, Florentin Hofmeister, Gabriele Chiogna, Jingshui Huang, Fabian Merk and Markus Disse. 2024. “ SWAT-GL: A New Glacier Routine For the Hydrological Model SWAT.” JAWRA Journal of the American Water Resources Association 00 (0): 1–12. https://doi.org/10.1111/1752-1688.13199.
-
-
 
 And for the application/evaluation we did, please refer to: <br/>
 
