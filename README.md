@@ -1,6 +1,6 @@
-# SWAT-GL Rev664 <img title="" src="../images/sgl_logo.png" alt="loading-ag-129" width="8%">
+# SWAT-GL Rev664 <img title="" src="file:///images/sgl_logo.png" alt="loading-ag-129" width="80">
 
-This repository contains SWAT-GL, a modified version of the hydrological model [SWAT](https://swat.tamu.edu/) (Soil Water Assessment Tool). SWAT-GL extends the traditional SWAT by explicitly considering glacier dynamics. 
+This repository contains SWAT-GL, a modified version of the hydrological model [SWAT](https://swat.tamu.edu/) (Soil Water Assessment Tool). SWAT-GL extends the traditional SWAT by explicitly considering glacier dynamics. The version for SWAT+, called SWAT+GL, can be accessed [here](https://gitlab.com/lshm1/swatpgl).
 
 SWAT-GL was developed to improve the applicability of SWAT in high-mountaineous & glaciated basins.
 Summarized, it consists of:
@@ -13,13 +13,19 @@ Mass balance calculations are based on a simple temperature-degree approach, sim
 <br/> 
 The extended snow module contains a collection of snow melt approaches, that could be used alternatively to the default method of SWAT. Examples refer to rain on snow consideration or the incorporation of a radiation term.
 <br/> 
-Further insights about the implemention in SWAT can be received from our recently published Technical Note ([Schaffhauser et al. 2024](https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.13199)), as well as our application article available as preprint in HESS ([Schaffhauser et al. 2024b](https://hess.copernicus.org/preprints/hess-2024-89/)).
+Further insights about the implemention in SWAT can be received from our recently published Technical Note ([Schaffhauser et al. 2024](https://onlinelibrary.wiley.com/doi/10.1111/1752-1688.13199)), as well as our application article available as preprint in HESS ([Schaffhauser et al. 2025](https://hess.copernicus.org/articles/29/3227/2025/#abstract)).
 
 ## How to Cite
 
 In case you will use SWAT-GL, please cite as follows:<br/> 
 
 Schaffhauser, Timo, Ye Tuo, Florentin Hofmeister, Gabriele Chiogna, Jingshui Huang, Fabian Merk and Markus Disse. 2024. “ SWAT-GL: A New Glacier Routine For the Hydrological Model SWAT.” JAWRA Journal of the American Water Resources Association 00 (0): 1–12. https://doi.org/10.1111/1752-1688.13199.
+
+
+
+And for the application/evaluation we did, please refer to: <br/>
+
+Schaffhauser, T., Hofmeister, F., Chiogna, G., Merk, F., Tuo, Y., Machnitzke, J., Alcamo, L., Huang, J., and Disse, M.: Merits and limits of SWAT-GL: application in contrasting glaciated catchments, Hydrol. Earth Syst. Sci., 29, 3227–3256, [HESS - Merits and limits of SWAT-GL: application in contrasting glaciated catchments](https://doi.org/10.5194/hess-29-3227-2025), 2025.
 
 ## Contact
 
